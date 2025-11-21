@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ – VINIX Asset Hub</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- NAVBAR GLOBAL -->
+  <header class="main-header">
+    <div class="container header-wrapper">
+      <div class="logo">
+        VINIX <span>Asset Hub</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog-produk.html">Aset Digital</a></li>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="faq.html" class="active">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Belum login -->
+        <a href="login.html" class="btn-login" id="btn-login">Masuk</a>
+
+        <!-- Sudah login -->
+        <div class="header-profile" id="header-profile" style="display:none;">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <span class="profile-name" id="profile-name">User</span>
+          <button class="profile-logout" id="profile-logout">Keluar</button>
+        </div>
+  </header>
+
+  <main class="page">
+    <!-- HERO FAQ -->
+    <section class="faq-hero">
+      <div class="container">
+        <span class="badge">Pusat Bantuan</span>
+        <h1>Pertanyaan yang Sering Diajukan</h1>
+        <p class="faq-hero-subtitle">
+          Temukan jawaban seputar pembelian aset digital, cara penggunaan, dan hal teknis lainnya.
+        </p>
+      </div>
+    </section>
+
+    <!-- LIST FAQ -->
+    <section class="faq-section">
+      <div class="container">
+        <div class="faq-layout">
+          <div class="faq-intro">
+            <h2>Butuh bantuan cepat?</h2>
+            <p>
+              Jika pertanyaanmu belum terjawab di bawah, kamu bisa menghubungi admin VINIX7
+              melalui WhatsApp yang tersedia di halaman detail produk.
+            </p>
+          </div>
+
+          <div class="faq-list">
+            <!-- ITEM 1 -->
+            <details class="faq-item" open>
+              <summary>
+                Bagaimana cara membeli aset digital di VINIX Asset Hub?
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Pilih aset yang kamu inginkan di halaman katalog, klik tombol
+                  <strong>Beli via WhatsApp</strong>, kemudian ikuti instruksi dari admin
+                  untuk proses pembayaran dan pengiriman link download.
+                </p>
+              </div>
+            </details>
+
+            <!-- ITEM 2 -->
+            <details class="faq-item">
+              <summary>
+                Setelah bayar, kapan saya menerima file asetnya?
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Setelah pembayaran terkonfirmasi, link download akan dikirimkan maksimal
+                  beberapa menit setelah bukti transfer diterima. Biasanya prosesnya instan.
+                </p>
+              </div>
+            </details>
+
+            <!-- ITEM 3 -->
+            <details class="faq-item">
+              <summary>
+                Asetnya dalam format apa saja?
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Mayoritas aset tersedia dalam format <strong>Canva</strong>,
+                  <strong>PowerPoint (PPTX)</strong>, dan <strong>Figma</strong>. Format
+                  bisa berbeda di setiap produk, cek keterangan di detail produk sebelum membeli.
+                </p>
+              </div>
+            </details>
+
+            <!-- ITEM 4 -->
+            <details class="faq-item">
+              <summary>
+                Apakah aset ini boleh dipakai untuk keperluan komersial?
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Ya, selama mengikuti ketentuan lisensi yang tertera di masing-masing
+                  produk. Umumnya aset bisa digunakan untuk kebutuhan bisnis klien atau
+                  usaha sendiri, namun tidak boleh dijual ulang sebagai template.
+                </p>
+              </div>
+            </details>
+
+            <!-- ITEM 5 -->
+            <details class="faq-item">
+              <summary>
+                Apakah saya bisa request custom desain?
+              </summary>
+              <div class="faq-answer">
+                <p>
+                  Untuk saat ini fokus utama VINIX Asset Hub adalah penyediaan template
+                  siap pakai. Namun, permintaan custom masih bisa dipertimbangkan dengan
+                  biaya tambahan. Silakan hubungi admin untuk diskusi lebih lanjut.
+                </p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER GLOBAL -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>VINIX Asset Hub</h4>
+          <p>Sleman, Yogyakarta, Indonesia</p>
+          <p>085123456789</p>
+        </div>
+        <div class="footer-col">
+          <h4>Link</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="katalog-produk.html">Aset Digital</a></li>
+            <li><a href="faq.html"class="active">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">
+        &copy; 2025 VINIX Asset Hub. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- SCRIPT LOGIN STATE -->
+  <script src="auth.js"></script>
+</body>
+</html>

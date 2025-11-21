@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detail Produk – VINIX Asset Hub</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- NAVBAR GLOBAL -->
+  <header class="main-header">
+    <div class="container header-wrapper">
+      <div class="logo">
+        VINIX <span>Asset Hub</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog-produk.html" class="active">Aset Digital</a></li>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn-login" id="btn-login">Masuk</a>
+
+        <div class="header-profile" id="header-profile" style="display:none;">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <span class="profile-name" id="profile-name">User</span>
+          <button class="profile-logout" id="profile-logout">Keluar</button>
+        </div>
+  </header>
+
+  <main class="page">
+    <!-- BREADCRUMB -->
+    <section class="page-header" style="text-align:left;">
+      <div class="container">
+        <p class="breadcrumbs" id="detail-breadcrumb">
+          <a href="index.html">Beranda</a> /
+          <a href="katalog-produk.html">Katalog</a> /
+          <span id="detail-breadcrumb-category">Kategori</span> /
+          <span class="accent" id="detail-breadcrumb-title">Detail Produk</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- DETAIL PRODUK -->
+    <section class="product-detail">
+      <div class="container detail-grid">
+        <!-- KIRI: GAMBAR & DESKRIPSI -->
+        <div class="detail-visual">
+          <!-- Gambar utama -->
+          <div
+            class="product-thumb large detail-main-thumb"
+            id="detail-main-thumb"
+          >
+            <div class="platform-label" id="detail-platform">
+              <span class="dot canva" id="detail-platform-dot"></span>
+              <span id="detail-platform-name">Canva</span>
+            </div>
+          </div>
+
+          <!-- Thumbnail kecil (Cover, Problem, dll) -->
+          <div class="detail-thumb-row">
+            <button class="thumb-tab active" data-tab="cover">Cover</button>
+            <button class="thumb-tab" data-tab="problem">Problem</button>
+            <button class="thumb-tab" data-tab="solution">Solution</button>
+            <button class="thumb-tab" data-tab="market">Market</button>
+          </div>
+
+          <!-- Tab Deskripsi / Cara Penggunaan / Review -->
+          <div class="detail-tabs">
+            <button class="detail-tab active" data-panel="deskripsi">
+              Deskripsi Produk
+            </button>
+            <button class="detail-tab" data-panel="usage">
+              Cara Penggunaan
+            </button>
+            <button class="detail-tab" data-panel="review">
+              Review <span class="badge-pill" id="detail-review-count">0</span>
+            </button>
+          </div>
+
+          <!-- PANEL: DESKRIPSI -->
+          <div
+            class="detail-content detail-panel"
+            id="detail-deskripsi"
+            style="display:block;"
+          >
+            <h3 class="detail-content-title" id="detail-heading"></h3>
+            <p id="detail-paragraf-1"></p>
+            <p id="detail-paragraf-2"></p>
+            <p class="detail-note" id="detail-note"></p>
+          </div>
+
+          <!-- PANEL: CARA PENGGUNAAN -->
+          <div
+            class="detail-content detail-panel"
+            id="detail-usage"
+            style="display:none;"
+          >
+            <h3>Cara Menggunakan Aset Digital</h3>
+            <ul id="detail-usage-list"></ul>
+          </div>
+
+          <!-- PANEL: REVIEW -->
+          <div
+            class="detail-content detail-panel"
+            id="detail-review-box"
+            style="display:none;"
+          >
+            <h3>Ulasan Pembeli</h3>
+            <div id="review-list"></div>
+          </div>
+        </div>
+
+        <!-- KANAN: INFORMASI HARGA & BENEFIT (DINAMIS) -->
+        <aside class="detail-info">
+          <span class="detail-badge" id="detail-badge">Best Seller</span>
+
+          <h1 class="detail-title" id="detail-title"></h1>
+
+          <div class="detail-rating-line">
+            <span class="rating-stars" id="detail-stars">★★★★★</span>
+            <span class="rating-text" id="detail-review">0 (0 Review)</span>
+            <span class="rating-separator">•</span>
+            <span class="rating-text accent" id="detail-sold">Terjual 0+</span>
+          </div>
+
+          <p class="detail-price-label">Harga Spesial</p>
+          <p class="detail-price" id="detail-price"></p>
+
+          <div class="detail-benefits">
+            <p class="benefit-title">Apa yang Anda dapatkan:</p>
+            <ul id="detail-benefit-list"></ul>
+          </div>
+
+          <div class="detail-cta">
+            <a
+              id="detail-wa-btn"
+              href="#"
+              target="_blank"
+              class="btn-primary detail-cta-btn"
+            >
+              <i class="fa-brands fa-whatsapp"></i>
+              Beli Sekarang via WhatsApp
+            </a>
+            <p class="detail-garansi">
+              Garansi file bisa diakses selamanya • Instant Download
+            </p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER GLOBAL -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>VINIX Asset Hub</h4>
+          <p>Sleman, Yogyakarta, Indonesia</p>
+          <p>085123456789</p>
+        </div>
+        <div class="footer-col">
+          <h4>Link</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="katalog-produk.html">Aset Digital</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2025 VINIX Asset Hub. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- PENTING: sambungkan JS -->
+  <script src="scripts.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

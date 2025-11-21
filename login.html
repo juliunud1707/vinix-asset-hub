@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Masuk – VINIX Asset Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- NAVBAR GLOBAL (pakai header yang sudah diupdate di atas) -->
+  <header class="main-header">
+    <div class="container header-wrapper">
+      <div class="logo">
+        VINIX <span>Asset Hub</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog-produk.html">Aset Digital</a></li>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn-login" id="btn-login">Masuk</a>
+        <div class="header-profile" id="header-profile" style="display:none;">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <span class="profile-name" id="profile-name">User</span>
+          <button class="profile-logout" id="profile-logout">Keluar</button>
+        </div>
+  </header>
+
+  <main class="page auth-page">
+    <div class="container auth-wrapper">
+      <div class="auth-card">
+        <h1 class="auth-title">Welcome Back</h1>
+        <p class="auth-subtitle">
+          Don't have an account?
+          <a href="register.html">Register</a>
+        </p>
+
+        <form id="login-form" class="auth-form">
+          <div class="form-group">
+            <input
+              type="text"
+              name="identifier"
+              placeholder="Email / Username"
+              required
+            />
+          </div>
+          <div class="form-group">
+            <input
+              type="password"
+              name="password"
+              placeholder="Password"
+              required
+            />
+          </div>
+
+          <div class="auth-extra">
+            <a href="#" class="auth-link">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn-primary auth-btn-main">
+            Sign In
+          </button>
+
+          <button type="button" class="btn-outline auth-btn-google">
+            <i class="fa-brands fa-google"></i>
+            Sign In With Google
+          </button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER GLOBAL (boleh copy dari halaman lain) -->
+  <footer class="main-footer">
+    <div class="container">
+      <p class="copyright">
+        &copy; 2025 VINIX Asset Hub. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="scripts.js"></script> <!-- kalau kamu pakai -->
+  <script src="auth.js"></script>
+</body>
+</html>

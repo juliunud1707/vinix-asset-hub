@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Katalog Aset Digital – VINIX Asset Hub</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- NAVBAR GLOBAL -->
+  <header class="main-header">
+    <div class="container header-wrapper">
+      <div class="logo">
+        VINIX <span>Asset Hub</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog-produk.html" class="active">Aset Digital</a></li>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- tombol Masuk (kalau belum login) -->
+        <a href="login.html" class="btn-login" id="btn-login">Masuk</a>
+
+        <!-- profile user (kalau sudah login) -->
+        <div class="header-profile" id="header-profile" style="display:none;">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <span class="profile-name" id="profile-name">User</span>
+          <button class="profile-logout" id="profile-logout">Keluar</button>
+        </div>
+  </header>
+
+  <main class="page">
+    <!-- HEADER KATALOG -->
+    <section class="page-header">
+      <div class="container">
+        <p class="breadcrumbs">Beranda &rsaquo; Aset Digital</p>
+
+        <h1>
+          Katalog <span class="accent">Aset Digital Premium</span>
+        </h1>
+
+        <p class="page-subtitle">
+          Template siap pakai untuk akselerasi bisnis Anda. Format Canva, PPT,
+          &amp; Figma.
+        </p>
+
+        <!-- FILTER PILLS -->
+        <div class="filter-group">
+          <button class="filter-pill active" data-filter="all">Semua Aset</button>
+          <button class="filter-pill" data-filter="presentasi">Presentasi</button>
+          <button class="filter-pill" data-filter="media-sosial">Media Sosial</button>
+          <button class="filter-pill" data-filter="ui-kit">UI Kit</button>
+          <button class="filter-pill" data-filter="dokumen">Dokumen</button>
+        </div>
+      </div>
+    </section>
+
+<!-- GRID PRODUK -->
+    <section class="catalog-grid">
+      <div class="container">
+        <div class="product-grid">
+
+          <!-- CARD 1 -->
+          <article class="product-card" data-category="ui-kit" data-product-id="ui-kit-ecommerce">
+            <div class="product-thumb">
+              <img src="assets/img1.png" alt="UI Kit E-Commerce">
+              <div class="platform-label"><span class="dot figma"></span> Figma</div>
+            </div>
+
+            <div class="product-body">
+              <p class="product-tag">UI / UX <span class="product-rating">★ 5.0</span></p>
+              <h3>Mobile App UI Kit E-Commerce System</h3>
+              <p class="product-desc">30+ slide siap pakai untuk pitching startup kepada investor.</p>
+              <p class="product-price">Rp 199.000</p>
+              <a href="detail-produk.html?product=ui-kit-ecommerce" class="btn-secondary">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- CARD 2 -->
+          <article class="product-card" data-category="media-sosial" data-product-id="ig-food">
+            <div class="product-thumb">
+              <img src="assets/img2.png" alt="IG Food Template">
+              <div class="platform-label"><span class="dot canva"></span> Canva</div>
+            </div>
+
+            <div class="product-body">
+              <p class="product-tag">Media Sosial <span class="product-rating">★ 4.8</span></p>
+              <h3>30 Template Instagram Bisnis Makanan Modern</h3>
+              <p class="product-desc">Feed &amp; story template untuk promosi restoran dan cafe.</p>
+              <p class="product-price">Rp 99.000</p>
+              <a href="detail-produk.html?product=ig-food" class="btn-secondary">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- CARD 3 -->
+          <article class="product-card" data-category="presentasi" data-product-id="pitch-deck">
+            <div class="product-thumb">
+              <img src="assets/img3.png" alt="Pitch Deck Investor">
+              <div class="platform-label"><span class="dot canva"></span> Canva</div>
+            </div>
+
+            <div class="product-body">
+              <p class="product-tag">Presentasi <span class="product-rating">★ 4.9</span></p>
+              <h3>Pitch Deck Investor Startup (25 Slide Premium)</h3>
+              <p class="product-desc">Template presentasi profesional untuk pitching ke investor.</p>
+              <p class="product-price">Rp 149.000</p>
+              <a href="detail-produk.html?product=pitch-deck" class="btn-secondary">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- CARD 4 -->
+          <article class="product-card" data-category="media-sosial" data-product-id="ig-story-promo">
+            <div class="product-thumb">
+              <img src="assets/img4.png" alt="IG Story Promo">
+              <div class="platform-label"><span class="dot canva"></span> Canva</div>
+            </div>
+
+            <div class="product-body">
+              <p class="product-tag">Media Sosial <span class="product-rating">★ 4.8</span></p>
+              <h3>Bundle Story Instagram Animasi (Sale Promo)</h3>
+              <p class="product-desc">Paket story animasi untuk promo flash sale &amp; campaign.</p>
+              <p class="product-price">Rp 79.000</p>
+              <a href="detail-produk.html?product=ig-story-promo" class="btn-secondary">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- CARD 5 -->
+          <article class="product-card" data-category="presentasi" data-product-id="company-profile">
+            <div class="product-thumb">
+              <img src="assets/img5.png" alt="Company Profile Corporate">
+              <div class="platform-label"><span class="dot figma"></span> Figma</div>
+            </div>
+
+            <div class="product-body">
+              <p class="product-tag">Web Design <span class="product-rating">★ 4.9</span></p>
+              <h3>Landing Page Kit: Company Profile Corporate</h3>
+              <p class="product-desc">UI kit landing page modern untuk berbagai jenis perusahaan.</p>
+              <p class="product-price">Rp 129.000</p>
+              <a href="detail-produk.html?product=company-profile" class="btn-secondary">Lihat Detail</a>
+            </div>
+          </article>
+
+          <!-- CARD 6 -->
+          <article class="product-card" data-category="dokumen" data-product-id="umkm-report">
+            <div class="product-thumb">
+              <img src="assets/img6.png" alt="Laporan Keuangan UMKM">
+              <div class="platform-label"><span class="dot word"></span> Word</div>
+            </div>
+
+            <div class="product-body">
+              <p class="product-tag">Dokumen <span class="product-rating">★ 4.7</span></p>
+              <h3>Template Laporan Keuangan UMKM Otomatis</h3>
+              <p class="product-desc">Format laporan siap pakai untuk usaha kecil &amp; menengah.</p>
+              <p class="product-price">Rp 49.000</p>
+              <a href="detail-produk.html?product=umkm-report" class="btn-secondary">Lihat Detail</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+
+  <!-- FOOTER GLOBAL -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>VINIX Asset Hub</h4>
+          <p>Sleman, Yogyakarta, Indonesia</p>
+          <p>085123456789</p>
+        </div>
+        <div class="footer-col">
+          <h4>Link</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="katalog-produk.html">Aset Digital</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2025 VINIX Asset Hub. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- JS FILTER + DETAIL -->
+  <script src="scripts.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

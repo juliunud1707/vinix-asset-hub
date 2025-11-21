@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VINIX Asset Hub - Homepage</title>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAVBAR-->
+  <header class="main-header">
+    <div class="container header-wrapper">
+      <div class="logo">
+        VINIX <span>Asset Hub</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html" class="active">Beranda</a></li>
+          <li><a href="katalog-produk.html">Aset Digital</a></li>
+          <li><a href="tentang-kami.html">Tentang Kami</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- tombol Masuk (kalau belum login) -->
+        <a href="login.html" class="btn-login" id="btn-login">Masuk</a>
+
+        <!-- profile user (kalau sudah login) -->
+        <div class="header-profile" id="header-profile" style="display:none;">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <span class="profile-name" id="profile-name">User</span>
+          <button class="profile-logout" id="profile-logout">Keluar</button>
+        </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Aset Digital Premium</p>
+          <h1>
+            Aset Digital Premium<br>
+            dari Pakar Industri <span class="highlight">VINIX7</span>
+          </h1>
+          <p class="hero-desc">
+            Kami menyediakan aset digital berkualitas tinggi untuk membantu bisnis Anda tampil
+            profesional dan naik kelas.
+          </p>
+
+          <div class="hero-actions">
+            <div class="stat-item">
+              <div class="stat-icon">
+                <i class="fa-solid fa-box-open"></i>
+              </div>
+              <div>
+                <p class="stat-number">100+</p>
+                <p class="stat-label">Aset berkualitas</p>
+              </div>
+            </div>
+
+            <a href="katalog-produk.html" class="btn-primary">Jelajahi Aset</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+        <img src="assets/hero.png" alt="Hero Image">
+        </div>
+    </section>
+
+    <!-- PRODUK UNGGULAN -->
+    <section class="product-showcase">
+      <div class="container">
+        <div class="section-header">
+          <h2>Produk unggulan</h2>
+          <span class="section-arrow">&rsaquo;</span>
+        </div>
+
+        <div class="product-list">
+          <article class="product-card">
+            <div class="product-thumb">
+              <img src="assets/img1.png" alt="Produk 1">
+            </div>
+            <div class="product-body">
+              <h3>Paket Template Pitch Deck Investor</h3>
+              <p class="product-meta">Platform: Figma / Canva</p>
+              <p class="product-desc">
+                25+ slide siap edit untuk mempresentasikan bisnis Anda secara profesional.
+              </p>
+              <p class="product-price">Rp399.000</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-thumb">
+              <img src="assets/img2.png" alt="Produk 2">
+            </div>
+            <div class="product-body">
+              <h3>Paket Template Proposal Bisnis</h3>
+              <p class="product-meta">Platform: Figma / Canva</p>
+              <p class="product-desc">
+                Template proposal bisnis modern untuk pitching ke klien maupun investor.
+              </p>
+              <p class="product-price">Rp299.000</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-thumb">
+              <img src="assets/img3.png" alt="Produk 3">
+            </div>
+            <div class="product-body">
+              <h3>Paket Template Company Profile</h3>
+              <p class="product-meta">Platform: Figma / Canva</p>
+              <p class="product-desc">
+                Company profile profesional untuk memperkuat branding perusahaan.
+              </p>
+              <p class="product-price">Rp349.000</p>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-thumb">
+              <img src="assets/img4.png" alt="Produk 4">
+            </div>
+            <div class="product-body">
+              <h3>Paket Template Social Media Kit</h3>
+              <p class="product-meta">Platform: Canva</p>
+              <p class="product-desc">
+                60+ desain konten untuk meningkatkan kehadiran brand di sosial media.
+              </p>
+              <p class="product-price">Rp259.000</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENGAPA BELI DI SINI -->
+    <section class="value-proposition">
+      <div class="container">
+        <h2>Mengapa beli di sini?</h2>
+        <div class="value-list">
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fa-solid fa-user-tie"></i>
+            </div>
+            <p class="value-title">Dibuat oleh Pakar</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <p class="value-title">Hemat Waktu & Biaya</p>
+          </div>
+
+          <div class="value-item">
+            <div class="value-icon">
+              <i class="fa-solid fa-check"></i>
+            </div>
+            <p class="value-title">Langsung Siap Pakai</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="testimonial">
+      <div class="container">
+        <h2 class="section-title">Testimoni</h2>
+
+        <div class="testimonial-list">
+          <article class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h3 class="testi-name">Lorem Ipsum</h3>
+            <p class="testi-text">
+              Template pitch deck-nya sangat membantu, desainnya profesional dan mudah disesuaikan.
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h3 class="testi-name">Lorem Ipsum</h3>
+            <p class="testi-text">
+              Proses pembelian cepat, file langsung bisa dipakai untuk presentasi ke investor.
+            </p>
+          </article>
+
+          <article class="testimonial-card">
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <h3 class="testi-name">Lorem Ipsum</h3>
+            <p class="testi-text">
+              Kualitas desain sangat bagus, sesuai dengan standar brand startup modern.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER-->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-columns">
+        <div class="footer-col">
+          <h4>VINIX Asset Hub</h4>
+          <p>Sleman, Yogyakarta, Indonesia</p>
+          <p>085123456789</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Link</h4>
+          <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="katalog-produk.html">Aset Digital</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Kontak</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">TikTok</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="copyright">
+        &copy; 2025 VINIX Asset Hub. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Script untuk katalog (kalau ada) + auth login -->
+  <script src="scripts.js"></script>
+  <script src="auth.js"></script>
+</body>
+</html>

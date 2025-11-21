@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Statistik Penjualan – VINIX Asset Hub</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header class="main-header">
+    <div class="container header-wrapper">
+      <div class="logo">
+        VINIX <span>Asset Hub</span>
+      </div>
+
+      <nav class="main-nav">
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="katalog-produk.html">Aset Digital</a></li>
+          <li><a href="statistik.html" class="active">Statistik</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="login.html" class="btn-login" id="btn-login">Masuk</a>
+        <div class="header-profile" id="header-profile" style="display:none;">
+          <div class="profile-avatar" id="profile-avatar">U</div>
+          <span class="profile-name" id="profile-name">User</span>
+          <button class="profile-logout" id="profile-logout">Keluar</button>
+        </div>
+  </header>
+
+  <main class="page">
+    <section class="page-header">
+      <div class="container">
+        <h1>Statistik Penjualan Aset Digital</h1>
+        <p class="page-subtitle">
+          Insight sederhana jumlah penjualan per bulan dan per kategori.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container chart-grid">
+        <div class="chart-card">
+          <h3>Penjualan per Bulan</h3>
+          <canvas id="salesByMonth"></canvas>
+        </div>
+
+        <div class="chart-card">
+          <h3>Penjualan per Kategori</h3>
+          <canvas id="salesByCategory"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="container">
+      <p class="copyright">
+        &copy; 2025 VINIX Asset Hub. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <script src="auth.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const ctx1 = document.getElementById("salesByMonth").getContext("2d");
+      new Chart(ctx1, {
+        type: "line",
+        data: {
+          labels: ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun"],
+          datasets: [
+            {
+              label: "Penjualan",
+              data: [30, 45, 60, 80, 70, 95],
+              tension: 0.3,
+              fill: false,
+            },
+          ],
+        },
+      });
+
+      const ctx2 = document
+        .getElementById("salesByCategory")
+        .getContext("2d");
+      new Chart(ctx2, {
+        type: "bar",
+        data: {
+          labels: ["Presentasi", "Media Sosial", "UI Kit", "Dokumen"],
+          datasets: [
+            {
+              label: "Total Terjual",
+              data: [500, 300, 150, 180],
+            },
+          ],
+        },
+      });
+    });
+  </script>
+</body>
+</html>
